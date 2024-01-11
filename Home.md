@@ -1,7 +1,7 @@
 Welcome to the the-startup-responsive-interactieve-website wiki!
 
 - [Analyseren](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/1.-Analyseren)
-- [Ontwerpen]()
-- [Bouwen]()
-- [Integreren]()
-- [Testen]()
+- [Ontwerpen](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen)
+- [Bouwen](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/3.-Bouwen)
+- [Integreren](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/4.-Integreren)
+- [Testen](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/5.-Testen)
