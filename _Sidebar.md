@@ -18,5 +18,5 @@
 
 ## 📝 Reflectie & Review
  
-> [✨ Sprint review](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/Sprint-review) <br>
+> [🏃‍♀️ Sprint review](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/Sprint-review) <br>
  
