@@ -8,7 +8,7 @@
  
 > [🔍 Analyseren](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/1.-Analyseren) <br>
 
-> [✍🏻 Ontwerpen](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen) <br>
+> [✏️ Ontwerpen](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen) <br>
 
 > [🏗️ Bouwen](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/3.-Bouwen) <br>
 
