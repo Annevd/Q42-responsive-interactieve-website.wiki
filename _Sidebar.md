@@ -2,7 +2,7 @@
 
 ## 🏠 Home
  
-> [📦 Inhoud]()
+> [📦 Inhoud](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/)
  
 ## 🌱 Development Lifecycle
  
