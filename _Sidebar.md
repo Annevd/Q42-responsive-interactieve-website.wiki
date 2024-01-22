@@ -6,7 +6,7 @@
  
 ## 🌱 Development Lifecycle
  
-> [🧐 Analyseren](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/1.-Analyseren) <br>
+> [🔍 Analyseren](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/1.-Analyseren) <br>
 
 > [✍🏻 Ontwerpen](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen) <br>
 
