@@ -14,7 +14,7 @@
 
 > [📁 Integreren](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/4.-Integreren) <br>
 
-> [🧪 Testen](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/5.-Testen)
+> [🎮 Testen](https://github.com/Annevd/the-startup-responsive-interactieve-website/wiki/5.-Testen)
 
 ## 📝 Reflectie & Review
  
