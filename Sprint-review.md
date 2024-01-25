@@ -1,7 +1,7 @@
 # Sprint review 
 
 ## Oplevering website Q42
-Op 25 januari 2024 hebben wij de vijfde sprint review met dit keer de opdrachtgever van [Q42](www.q42.nl) gehad.
+Op 25 januari 2024 hebben wij de vijfde sprint review met dit keer de opdrachtgever van [Q42](https://www.q42.nl/) gehad.
 
 Wij zijn hiervoor naar het kantoor van Q42 in Amsterdam geweest. Ik heb mijn website gepresenteerd aan Marvin Sernee en Natalie, onze opdrachtgevers en Lisa.
 
